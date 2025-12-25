@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Seventeen Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Sweet Seventeen Celebration</h1>
+        <p>Join us for an elegant evening of joy and memories.</p>
+        <p><strong>Date:</strong> [Insert Date, e.g., July 15, 2023]</p>
+    </header>
+
+    <section class="details">
+        <h2>Event Details</h2>
+        <div class="detail-item">
+            <h3>Time</h3>
+            <p>7:00 PM - 11:00 PM</p>
+        </div>
+        <div class="detail-item">
+            <h3>Location</h3>
+            <p>[Insert Venue, e.g., Grand Ballroom, 123 Elegance Ave, City, State]</p>
+        </div>
+        <div class="detail-item">
+            <h3>Dress Code</h3>
+            <p>Elegant Formal</p>
+        </div>
+    </section>
+
+    <section class="rsvp">
+        <h2>RSVP</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" required>
+            
+            <button type="submit">Submit RSVP</button>
+        </form>
+    </section>
+
+    <section class="gallery">
+        <h2>Memories</h2>
+        <div class="photos">
+            <img src="https://via.placeholder.com/300x200/ffffff/cccccc?text=Photo+1" alt="Placeholder Photo 1">
+            <img src="https://via.placeholder.com/300x200/ffffff/cccccc?text=Photo+2" alt="Placeholder Photo 2">
+            <img src="https://via.placeholder.com/300x200/ffffff/cccccc?text=Photo+3" alt="Placeholder Photo 3">
+        </div>
+    </section>
+
+    <footer>
+        <p>For inquiries, contact [Your Name] at [Your Email/Phone].</p>
+    </footer>
+</body>
+</html>
